@@ -1,0 +1,3 @@
+Ram Meomory 7.6 GB
+disk available 956 GB
+virtualization enable
